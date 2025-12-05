@@ -1,0 +1,5 @@
+{
+  "name": "Online Food Ordering System",
+  "description": "A comprehensive Online Food Ordering System implementing database management, basic CRUD operations, advanced recommendation algorithms, and dynamic pricing.",
+  "requestFramePermissions": []
+}
